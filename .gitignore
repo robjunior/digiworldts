@@ -106,3 +106,13 @@ backend/data/*.bak-*
 # local editor/tool session files (machine-specific paths)
 data/tileset/digiworld.tiled-session
 frontend/src/styles/lobby-css-test.html
+
+# Local AI/agent tooling artifacts — never commit
+.hermes/
+.omo/
+.opencode/
+.claude/
+.cursor/
+.codex/
+.aider/
+.agents/
